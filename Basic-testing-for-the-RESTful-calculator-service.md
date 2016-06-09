@@ -1,3 +1,5 @@
+This describes how to perform our basic CRUD operations against the restcalc service.
+
 An initial curl request which acts as a get against the api and should return a json blob of what's in the database
 
 `curl http://localhost:8000/calculations/`
